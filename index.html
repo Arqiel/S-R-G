@@ -3,44 +3,80 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <meta name="description" content="SchoolerPro - A better way to learn" />
-
-    <title>SchoolerPro | A Better Way to Learn</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
+    <title>Schooler Pro - Header</title>
+    <!-- Google Fonts: Poppins და Inter -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-
-    <!-- CSS files -->
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/header.css" />
-    <link rel="stylesheet" href="css/main.css" />
-    <link rel="stylesheet" href="css/team.css" />
+    <link rel="stylesheet" href="./css/style.css" />
   </head>
-
   <body>
-    <header class="site-header">
-      <!-- Header section: Gaga -->
+    <!-- ================= HEADER SECTION (გაგა)================= -->
+    <header class="header">
+      <div class="header-container">
+        <!-- ლოგო -->
+        <a href="#" class="header-logo">
+          <div class="logo-icon">
+            <!-- მარტივი SVG იკონა ლოგოსთვის (შეგიძლია ჩაანაცვლო სურათით) -->
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12 3L1 9L5 11.18V17.18L12 21L19 17.18V11.18L21 10.09V17H23V9L12 3ZM18.82 9L12 12.72L5.18 9L12 5.28L18.82 9ZM17 15.99L12 18.72L7 15.99V12.27L12 15L17 12.27V15.99Z"
+                fill="white"
+              />
+            </svg>
+          </div>
+          <span class="logo-text"
+            >SCHOOLER<span class="logo-pro">PRO</span></span
+          >
+        </a>
+
+        <!-- ნავიგაცია და ღილაკი -->
+        <nav class="header-nav">
+          <ul class="nav-list">
+            <li><a href="#" class="nav-link active">Home</a></li>
+            <li><a href="#" class="nav-link">About Us</a></li>
+            <li><a href="#" class="nav-link">Blogs</a></li>
+            <li><a href="#" class="nav-link">Contact Us</a></li>
+          </ul>
+          <a href="#" class="btn-register">Registered Now</a>
+        </nav>
+      </div>
     </header>
 
-    <main>
-      <section class="hero-section" id="home">
-        <!-- Hero section: Sandro -->
-      </section>
+    <!-- ================= HERO SECTION (გაგა)================= -->
+    <section class="hero">
+      <div class="hero-overlay">
+        <div class="hero-container">
+          <div class="hero-content">
+            <p class="hero-subtitle">
+              LEARN WITH SCHOOLERPRO AND EXPLORE YOURSELF
+            </p>
+            <h1 class="hero-title">
+              A Better Way <br />
+              to Learn
+            </h1>
+            <p class="hero-description">
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout.
+            </p>
+            <a href="#" class="hero-btn">Join for Free</a>
+          </div>
+        </div>
 
-      <section class="about-section" id="about">
-        <!-- About Us section: Sandro -->
-      </section>
-
-      <section class="team-section" id="team">
-        <!-- Our Team section: Rati -->
-      </section>
-    </main>
+        <!-- ქვედა წერტილები -->
+        <div class="hero-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </section>
   </body>
 </html>

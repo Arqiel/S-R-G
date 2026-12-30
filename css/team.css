@@ -12,6 +12,14 @@
   justify-content: flex-start;
 }
 
+.team-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: min(1370px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
 #ot {
   position: relative;
   font-family: "Open Sans", sans-serif;
@@ -21,7 +29,7 @@
   letter-spacing: 0%;
   text-transform: uppercase;
   color: #2e7af4;
-  margin-left: 301px;
+  margin-left: 26px;
   margin-top: 39px;
 }
 
@@ -43,7 +51,7 @@ h31 {
   line-height: 100%;
   letter-spacing: 0%;
   color: #000000;
-  margin-left: 275px;
+  margin-left: 0;
   margin-top: 10px;
 }
 
@@ -90,15 +98,14 @@ h31 {
   bottom: 55px;
   left: 50%;
   transform: translateX(-50%);
-  width: min(197px, calc(100% - 16px));
+  width: 197px;
   height: 18px;
   margin: 0;
   color: #555555;
   font-family: "Open Sans", sans-serif;
-  font-size: clamp(12px, 1.47vw, 20px);
+  font-size: 20px;
   font-weight: 700;
-  line-height: clamp(15px, 1.84vw, 25px);
+  line-height: 25px;
   letter-spacing: 0;
   text-align: center;
 }
-

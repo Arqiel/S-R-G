@@ -1,23 +1,13 @@
 .team-section {
-  position: relative;
   width: 100%;
-  margin-top: 0px;
-  max-width: 100%;
-  min-height: 541px;
-  margin-inline: auto;
+  padding: 40px clamp(20px, 5vw, 80px) 56px;
   background: #f8f8f8;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-start;
 }
 
 .team-content {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  width: min(1370px, calc(100% - 32px));
-  margin-inline: auto;
+  width: 100%;
 }
 
 #ot {
@@ -29,8 +19,8 @@
   letter-spacing: 0%;
   text-transform: uppercase;
   color: #2e7af4;
-  margin-left: 26px;
-  margin-top: 39px;
+  margin: 0 0 10px 26px;
+  text-decoration: none;
 }
 
 #ot::before {
@@ -44,68 +34,78 @@
   opacity: 1;
 }
 
-h31 {
+.team-section h2 {
   font-family: "Gilroy-Bold", sans-serif;
   font-weight: 400;
   font-size: 50px;
   line-height: 100%;
   letter-spacing: 0%;
   color: #000000;
-  margin-left: 0;
-  margin-top: 10px;
+  margin: 0;
 }
 
 .sglist {
   width: 100%;
-  margin-top: 45px;
-  display: flex;
-  flex-wrap: nowrap;
-  justify-content: center;
-  gap: 24px;
+  margin: 40px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 24px);
 }
 
 .sglist li {
-  position: relative;
-  box-sizing: border-box;
-  flex: 1 1 253.40625px;
   min-width: 0;
-  max-width: 253.40625px;
-  width: 253.40625px;
-  height: 306px;
+  min-height: 306px;
   border-radius: 8px;
   background: #ffffff;
   list-style: none;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding-top: 16px;
+  padding: 16px;
 }
 
 .sglist li img {
-  position: relative;
-  top: 8.29px;
-  left: 0.63px;
-  width: min(191.17022705078125px, calc(100% - 16px));
-  height: auto;
+  width: min(191px, 100%);
   aspect-ratio: 1;
   border-radius: 50%;
   object-fit: cover;
 }
 
 .sglist li p {
-  position: absolute;
-  top: 233px;
-  bottom: 55px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 197px;
-  height: 18px;
-  margin: 0;
+  margin: 24px 0 0;
   color: #555555;
   font-family: "Open Sans", sans-serif;
-  font-size: 20px;
+  font-size: clamp(14px, 1.3vw, 20px);
   font-weight: 700;
-  line-height: 25px;
+  line-height: 1.25;
   letter-spacing: 0;
   text-align: center;
+}
+
+@media (max-width: 900px) {
+  .sglist {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .team-section {
+    padding-block: 32px 40px;
+  }
+
+  .team-section h2 {
+    font-size: 40px;
+  }
+
+  .sglist {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 28px;
+  }
+}
+
+@media (max-width: 380px) {
+  .sglist {
+    grid-template-columns: 1fr;
+  }
 }

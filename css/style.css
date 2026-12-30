@@ -1,38 +1,17 @@
-
-/* =========================
-   GENERAL SETTINGS
-========================= */
-
+/* ================= RESET & BASE ================= */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: 'Poppins', sans-serif;
-    color: #222222;
-    background-color: #ffffff;
+  font-family: "Inter", sans-serif;
+  background-color: #f8faff; /* უბრალოდ ფონი, რომ თეთრი ჰედერი გამოჩნდეს */
 }
 
-img {
-    max-width: 100%;
-    display: block;
-}
+/* ================= HEADER STYLES (გაგა) ================= */
 
-a {
-    text-decoration: none;
-}
+/* ================= HERO SECTION (გაგა) ================= */
 
-button {
-    font-family: inherit;
-}
 
-.container {
-    width: min(100% - 40px, 1140px);
-    margin-inline: auto;
-}
